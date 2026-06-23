@@ -3,63 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modern Calculator</title>
-
+    <title>Modern Image Gallery</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <button id="theme-toggle">
-        Dark Mode
-    </button>
 
-    <div class="calculator">
+    <div class="container">
+
+        <h1>Image Gallery</h1>
 
         <input
             type="text"
-            id="display"
-            readonly
+            id="search"
+            placeholder="Search images..."
         >
 
-        <button id = "copy-btn">
-            Copy
+        <button id="theme-toggle">
+            🌙 Dark Mode
         </button>
 
-        <div class="buttons">
+        <div class="filters">
+            <button class="filter-btn">All</button>
+            <button class="filter-btn">Nature</button>
+            <button class="filter-btn">Cars</button>
+            <button class="filter-btn">Animals</button>
+            <button class="filter-btn">Technology</button>
+        </div>
 
-            <button>C</button>
-            <button>⌫</button>
-            <button>%</button>
-            <button>/</button>
+        <div class="gallery">
 
-            <button>7</button>
-            <button>8</button>
-            <button>9</button>
-            <button>*</button>
-
-            <button>4</button>
-            <button>5</button>
-            <button>6</button>
-            <button>-</button>
-
-            <button>1</button>
-            <button>2</button>
-            <button>3</button>
-            <button>+</button>
-
-            <button>0</button>
-            <button>.</button>
-            <button>=</button>
+            <!-- Images will come here -->
 
         </div>
 
-        <div class="history">
-            <h3>History</h3>
+        <div class="lightbox">
 
-            <button id="clear-history">
-                Clear 
+            <button id="download-btn">
+                ⬇ Download
+            </button>
+            
+            <span class="close">&times;</span>
+
+            <button class="prev">
+                &#10094;
             </button>
 
-            <ul id="history-list"></ul>
+            <p id="counter"></p>
+
+            <img id="lightbox-img">
+
+            <button class="next">
+                &#10095;
+            </button>
         </div>
 
     </div>
